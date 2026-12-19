@@ -1,0 +1,41 @@
+{
+ "trip_mode": "auto",
+ "aa_tiles": [
+  {
+   "id": "speed",
+   "on": true
+  },
+  {
+   "id": "mileage",
+   "on": true
+  },
+  {
+   "id": "distance",
+   "on": true
+  },
+  {
+   "id": "rpm",
+   "on": true
+  },
+  {
+   "id": "fuel",
+   "on": true
+  },
+  {
+   "id": "coolant",
+   "on": true
+  },
+  {
+   "id": "battery",
+   "on": true
+  },
+  {
+   "id": "engine_time",
+   "on": true
+  },
+  {
+   "id": "trip",
+   "on": true
+  }
+ ]
+}

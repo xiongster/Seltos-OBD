@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Škoda brand colours: Electric Green background, Emerald Green emblem -->
+    <color name="icon_bg">#FF78FAAE</color>
+    <color name="icon_fg">#FF0E3A2F</color>
+</resources>

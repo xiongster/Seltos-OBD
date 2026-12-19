@@ -1,0 +1,39 @@
+{
+ "id": "seltos",
+ "default": true,
+ "make": "Kia",
+ "short": "Seltos",
+ "logo": "kia",
+ "name": "Kia Seltos",
+ "variant": "1.5 Petrol · Manual",
+ "engine": "Smartstream G1.5 · 1497 cc · 4 cylinders · naturally aspirated",
+ "battery": "Not recorded",
+ "fuel_tank": "50 litres",
+ "fuel_type": "petrol",
+ "displacement_l": 1.497,
+ "volumetric_efficiency": 0.85,
+ "fuel_price": 95.0,
+ "currency": "₹",
+ "photo_prefix": "seltos",
+ "multi_pid": false,
+ "multi_pid_max_bytes": 7,
+ "match": {},
+ "source": "Starter profile for the Kia Seltos (India). Pick your exact variant in My Car → Car settings. Fuel estimates self-correct after a few full-tank fill-ups logged in the Fuel Log.",
+ "variants": [
+  {"label": "1.5 Petrol · Manual", "engine": "Smartstream G1.5 · 1497 cc · 4 cylinders · naturally aspirated", "displacement_l": 1.497, "fuel_type": "petrol", "volumetric_efficiency": 0.85},
+  {"label": "1.5 Petrol · IVT Automatic", "engine": "Smartstream G1.5 · 1497 cc · 4 cylinders · naturally aspirated", "displacement_l": 1.497, "fuel_type": "petrol", "volumetric_efficiency": 0.85},
+  {"label": "1.5 Turbo GDi Petrol · DCT", "engine": "Smartstream G1.5 T-GDi · 1482 cc · 4 cylinders · turbo", "displacement_l": 1.482, "fuel_type": "petrol", "volumetric_efficiency": 0.95},
+  {"label": "1.5 CRDi Diesel · Manual", "engine": "U2 1.5 CRDi · 1493 cc · 4 cylinders · turbo diesel", "displacement_l": 1.493, "fuel_type": "diesel", "volumetric_efficiency": 0.9},
+  {"label": "1.5 CRDi Diesel · Automatic", "engine": "U2 1.5 CRDi · 1493 cc · 4 cylinders · turbo diesel", "displacement_l": 1.493, "fuel_type": "diesel", "volumetric_efficiency": 0.9}
+ ],
+ "colors": [
+  {"id": "glacier-white-pearl", "label": "Glacier White Pearl", "hex": "#f1f2f0"},
+  {"id": "sparkling-silver", "label": "Sparkling Silver", "hex": "#b9bcc0"},
+  {"id": "gravity-grey", "label": "Gravity Grey", "hex": "#6b6f73"},
+  {"id": "aurora-black-pearl", "label": "Aurora Black Pearl", "hex": "#17181a"},
+  {"id": "imperial-blue", "label": "Imperial Blue", "hex": "#1f3a5f"},
+  {"id": "intense-red", "label": "Intense Red", "hex": "#9b1226"},
+  {"id": "pewter-olive", "label": "Pewter Olive", "hex": "#5f6350"}
+ ],
+ "color": "glacier-white-pearl"
+}
